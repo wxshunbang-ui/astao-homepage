@@ -9,7 +9,7 @@
     <meta property="og:title" content="阿星Astao_ · 个人主页">
     <meta property="og:description" content="阿星Astao_ 自媒体个人主页 — 视频作品、直播专区、资料下载、粉丝互动。">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="https://via.placeholder.com/1200x630/007AFF/FFFFFF?text=阿星Astao_">
+    <meta property="og:image" content="https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_11a9912e8f81d4af415a0d25f0cfce48.jpeg?from=2956013662">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="阿星Astao_ · 个人主页">
@@ -25,10 +25,9 @@
         "name": "阿星Astao_",
         "url": "https://wxshunbang-ui.github.io/astao-homepage/",
         "sameAs": [
-            "https://weibo.com/astao",
-            "https://space.bilibili.com/astao",
-            "https://www.douyin.com/user/astao",
-            "https://www.xiaohongshu.com/user/astao"
+            "https://weibo.com/u/7266695912",
+            "https://www.douyin.com/user/AXINGEV",
+            "https://www.xiaohongshu.com/user/profile/阿星Astro"
         ]
     }
     </script>
@@ -141,13 +140,13 @@
             width: 32px;
             height: 32px;
             border-radius: 50%;
-            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #fff;
-            font-size: 14px;
-            font-weight: 700;
+            overflow: hidden;
+        }
+
+        .nav-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .nav-links {
@@ -336,15 +335,15 @@
             width: 120px;
             height: 120px;
             border-radius: 50%;
-            background: linear-gradient(135deg, #667eea, #764ba2);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 48px;
-            color: #fff;
-            font-weight: 700;
+            overflow: hidden;
             position: relative;
             z-index: 1;
+        }
+
+        .hero-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
         }
 
         .avatar-glow {
@@ -462,6 +461,7 @@
 
         .social-btn.weibo:hover { background: #E6162D; border-color: #E6162D; }
         .social-btn.douyin:hover { background: #000; border-color: #000; }
+        .social-btn.wechat-channel:hover { background: #07C160; border-color: #07C160; }
         .social-btn.bilibili:hover { background: #00A1D6; border-color: #00A1D6; }
         .social-btn.xiaohongshu:hover { background: #FE2C55; border-color: #FE2C55; }
 
@@ -1482,7 +1482,7 @@
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-brand">
-            <div class="nav-avatar">星</div>
+            <div class="nav-avatar"><img src="https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_11a9912e8f81d4af415a0d25f0cfce48.jpeg?from=2956013662" alt="阿星Astao_"></div>
             <span>阿星Astao_</span>
             <span class="live-badge" id="liveBadge">LIVE</span>
         </div>
@@ -1519,14 +1519,14 @@
         <div class="stagger" id="heroContent">
             <div class="hero-avatar-wrapper">
                 <div class="avatar-glow"></div>
-                <div class="hero-avatar">星</div>
+                <div class="hero-avatar"><img src="https://p3-pc.douyinpic.com/aweme/720x720/aweme-avatar/tos-cn-avt-0015_11a9912e8f81d4af415a0d25f0cfce48.jpeg?from=2956013662" alt="阿星Astao_"></div>
             </div>
             <h1 class="hero-name">阿星Astao_</h1>
             <div class="hero-verified">
                 <span class="verified-icon">✓</span>
                 微博认证博主
             </div>
-            <p class="hero-bio">分享生活的美好瞬间，记录每一段精彩旅程。<br>用镜头与文字，连接你我的故事。</p>
+            <p class="hero-bio">如果能帮助到你，我就很开心啦~<br>用镜头与文字，连接你我的故事。</p>
             <div class="hero-stats">
                 <div class="stat-item">
                     <div class="stat-number" data-target="1286000">0</div>
@@ -1542,16 +1542,19 @@
                 </div>
             </div>
             <div class="social-links">
-                <a href="#" class="social-btn weibo" title="微博">
+                <a href="https://weibo.com/u/7266695912" target="_blank" class="social-btn weibo" title="微博">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20c-4.612 0-8.598-2.065-8.598-5.57 0-1.873 1.143-4.04 3.1-6.085 2.612-2.73 5.655-3.96 6.8-2.748.502.53.488 1.4.083 2.43-.15.38.22.17.22.17 2.185-.927 4.12-1.015 4.87.14.39.6.37 1.41-.01 2.37-.13.33-.04.39.15.44 2.78.74 3.84 2.33 3.84 3.87 0 3.485-4.9 4.983-10.455 4.983zM6.14 15.1c.1 1.73 2.09 3.01 4.44 2.86 2.35-.15 4.14-1.63 4.04-3.36-.1-1.73-2.09-3.01-4.44-2.86-2.35.15-4.14 1.63-4.04 3.36zM20.1 4.2c-1.587-1.757-4.07-2.178-5.544-.94l.24-.19c1.785-1.41 4.42-1.03 5.894.86 1.475 1.887 1.21 4.53-.575 5.94l-.24.19c1.486-1.56 1.81-4.1.225-5.86zm-1.68 1.77c-.645-.82-1.785-1.01-2.55-.43.764-.578 1.904-.39 2.55.43.644.82.467 1.972-.397 2.57.576-.72.397-1.75-.403-2.57z"/></svg>
                 </a>
-                <a href="#" class="social-btn douyin" title="抖音">
+                <a href="https://www.douyin.com/user/AXINGEV" target="_blank" class="social-btn douyin" title="抖音 · 阿星Astro">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.51a6.27 6.27 0 00-.79-.05A6.34 6.34 0 003.15 15.17a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.71a8.19 8.19 0 004.76 1.52V6.79a4.82 4.82 0 01-1-.1z"/></svg>
                 </a>
-                <a href="#" class="social-btn bilibili" title="B站">
+                <a href="https://channels.weixin.qq.com/channel/阿星Astro." target="_blank" class="social-btn wechat-channel" title="视频号 · 阿星Astro.">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                </a>
+                <a href="#" target="_blank" class="social-btn bilibili" title="B站 · 阿星Astro_" style="position:relative;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 01-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 01.16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373z"/></svg>
                 </a>
-                <a href="#" class="social-btn xiaohongshu" title="小红书">
+                <a href="https://www.xiaohongshu.com/user/profile/阿星Astro" target="_blank" class="social-btn xiaohongshu" title="小红书 · 阿星Astro">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.5 14h-9a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5h9a.5.5 0 01.5.5v7a.5.5 0 01-.5.5zm-7-6v4h2v-4H9.5zm3 0v4h2v-4h-2z"/></svg>
                 </a>
             </div>
@@ -1706,8 +1709,8 @@
                     <div class="stat-icon douyin-icon">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="#6C5CE7"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.51a6.27 6.27 0 00-.79-.05A6.34 6.34 0 003.15 15.17a6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.34-6.34V8.71a8.19 8.19 0 004.76 1.52V6.79a4.82 4.82 0 01-1-.1z"/></svg>
                     </div>
-                    <div class="stat-number" data-target="3250000">0</div>
-                    <div class="stat-label">抖音获赞</div>
+                    <div class="stat-number" data-target="108285">0</div>
+                    <div class="stat-label">抖音粉丝</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-icon xiaohongshu-icon">
@@ -1723,16 +1726,16 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-social">
-            <a href="#" title="微博">
+            <a href="https://weibo.com/u/7266695912" target="_blank" title="微博">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M10.098 20c-4.612 0-8.598-2.065-8.598-5.57 0-1.873 1.143-4.04 3.1-6.085 2.612-2.73 5.655-3.96 6.8-2.748.502.53.488 1.4.083 2.43 2.185-.927 4.12-1.015 4.87.14.39.6.37 1.41-.01 2.37 2.78.74 3.84 2.33 3.84 3.87 0 3.485-4.9 4.983-10.455 4.983z"/></svg>
             </a>
-            <a href="#" title="B站">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774"/></svg>
-            </a>
-            <a href="#" title="抖音">
+            <a href="https://www.douyin.com/user/AXINGEV" target="_blank" title="抖音 · 阿星Astro">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.77 0 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.51a6.34 6.34 0 100 12.68 6.34 6.34 0 006.34-6.34V8.71a8.19 8.19 0 004.76 1.52V6.79a4.82 4.82 0 01-1-.1z"/></svg>
             </a>
-            <a href="#" title="小红书">
+            <a href="#" target="_blank" title="B站 · 阿星Astro_">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774"/></svg>
+            </a>
+            <a href="https://www.xiaohongshu.com/user/profile/阿星Astro" target="_blank" title="小红书 · 阿星Astro">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm4.5 14h-9a.5.5 0 01-.5-.5v-7a.5.5 0 01.5-.5h9a.5.5 0 01.5.5v7a.5.5 0 01-.5.5z"/></svg>
             </a>
         </div>
